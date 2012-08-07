@@ -1,0 +1,1 @@
+Welcome to the pidgin-lwqq wiki!
