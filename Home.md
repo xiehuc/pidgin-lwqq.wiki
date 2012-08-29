@@ -1,1 +1,1 @@
-[install on ubuntu ](https://github.com/xiehuc/pidgin-lwqq/wiki/install-on-ubuntu)
+[install on ubuntu ](https://github.com/xiehuc/pidgin-lwqq/wiki/installnation)
