@@ -14,5 +14,6 @@ thanks lainme(lainme993@gmail.com)
 ```
 sudo add-apt-repository ppa:lainme/pidgin-lwqq
 sudo apt-get update
-sudo apt-get install pidgin-lwqq
+sudo apt-get install libpurple0 pidgin-lwqq
 ```
+Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above. For debian, ```sudo apt-get install pidgin-lwqq``` is sufficient
