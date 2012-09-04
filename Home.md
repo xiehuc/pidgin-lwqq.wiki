@@ -1,3 +1,3 @@
-[install on ubuntu ](https://github.com/xiehuc/pidgin-lwqq/wiki/installnation)
+[Installation on Ubuntu ](https://github.com/xiehuc/pidgin-lwqq/wiki/installnation)
 
-[Install on Archlinux ](https://github.com/xiehuc/pidgin-lwqq/wiki/installation_arch)
+[Installation on Arch Linux ](https://github.com/xiehuc/pidgin-lwqq/wiki/installation_arch)
