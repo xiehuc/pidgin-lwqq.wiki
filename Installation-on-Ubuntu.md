@@ -9,7 +9,8 @@ make
 sudo make install
 ```
 
-note you also can installing by ppa;<br>
+note you also can install via ppa
+
 thanks lainme(lainme993@gmail.com)
 ```
 sudo add-apt-repository ppa:lainme/pidgin-lwqq
