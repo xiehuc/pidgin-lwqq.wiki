@@ -1,6 +1,6 @@
 ## Installation
 * [Install from source](https://github.com/xiehuc/pidgin-lwqq/wiki/Install-from-source)
-* [Installation on Ubuntu](https://github.com/xiehuc/pidgin-lwqq/wiki/Installation-on-Ubuntu-and-Debian)
+* [Installation on Ubuntu and Debian](https://github.com/xiehuc/pidgin-lwqq/wiki/Installation-on-Ubuntu-and-Debian)
 * [Installation on Arch Linux](https://github.com/xiehuc/pidgin-lwqq/wiki/Installation-on-Arch-Linux)
 * [从源代码安装](https://github.com/xiehuc/pidgin-lwqq/wiki/从源代码安装)
 * [在Ubuntu/Debian上安装](https://github.com/xiehuc/pidgin-lwqq/wiki/在-Ubuntu-和-Deiban-上安装)
