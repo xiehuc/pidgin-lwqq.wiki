@@ -3,7 +3,7 @@
 临时的解决办法是:
 
 /usr/share/accounts/providers/webqq.provider
-
+`
 <?xml version="1.0" encoding="UTF-8" ?>
 <!-- Generated using empathy/ubuntu-online-accounts/cc-plugins/generate-plugins.py
 Do NOT edit manually -->
@@ -11,9 +11,9 @@ Do NOT edit manually -->
 <name>WebQQ</name>
 <icon>webqq</icon>
 </provider>
-
+`
 /usr/share/accounts/services/webqq-im.service
-
+`
 <?xml version="1.0" encoding="UTF-8" ?>
 <!-- Generated using empathy/ubuntu-online-accounts/cc-plugins/generate-plugins.py
 Do NOT edit manually -->
@@ -36,7 +36,7 @@ Do NOT edit manually -->
 </template>
 
 </service>
-
+`
 
 前方高能
 
