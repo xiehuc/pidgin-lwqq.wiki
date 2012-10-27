@@ -1,5 +1,9 @@
 debug:产生调试信息.<br>
 首先需要满足编译的时候带有-g标识.(这个不用管.现在编译的配置文件都是打开的-g)<br>
+    cmake .. -DCMAKE_BUILD_TYPE=Debug
+    make
+    sudo make install
+安装debug版本。
 然后运行<br>
 
 `$gdb pidgin`<br>
