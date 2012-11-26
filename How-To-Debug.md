@@ -1,12 +1,22 @@
-debug:产生调试信息.<br>
-首先需要满足编译的时候带有-g标识.(这个不用管.现在编译的配置文件都是打开的-g)<br>
+HOW TO DEBUG
+============
+
+1.编译带调试信息
+--------------
+首先需要满足编译的时候带有-g标识.
+
     cmake .. -DCMAKE_BUILD_TYPE=Debug
     make
     sudo make install
-安装debug版本。
-然后运行<br>
 
-`$gdb pidgin`<br>
+安装debug版本。
+
+2.带gdb运行
+
+然后运行
+
+    $gdb pidgin
+
 会有如图的消息:
 
     GNU gdb (Ubuntu/Linaro 7.4-2012.04-0ubuntu2) 7.4-2012.04
@@ -21,6 +31,7 @@ debug:产生调试信息.<br>
     Reading symbols from /usr/bin/pidgin...Reading symbols from /usr/lib/debug/usr/bin/pidgin...done.<br>
     done.<br>
     (gdb)
+
 此时输入run (r)回车
 
     (gdb) r
@@ -41,6 +52,7 @@ debug:产生调试信息.<br>
         timeout=<optimized out>) at ../sysdeps/unix/sysv/linux/poll.c:87
     87	../sysdeps/unix/sysv/linux/poll.c: 没有那个文件或目录.
     (gdb) 
+
 现在已经在gdb里面了.当然这些信息还根本没有什么作用.<br>
 运行`(gdb) bt`可以查看系统调用栈,如下:
 
