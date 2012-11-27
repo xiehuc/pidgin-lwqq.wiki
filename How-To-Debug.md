@@ -3,8 +3,13 @@ HOW TO DEBUG
 
 1.编译带调试信息
 --------------
-首先需要满足编译的时候带有-g标识.
+因为从ppa上安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
 
+    git clone git://github.com/xiehuc/pidgin-lwqq.git
+
+然后需要满足编译的时候带有-g标识.
+
+    mkdir build;cd build
     cmake .. -DCMAKE_BUILD_TYPE=Debug
     make
     sudo make install
