@@ -44,3 +44,9 @@
     sudo cp libyahoo.so libwebqq.so
 
 临时凑合一下吧.
+
+
+**最新更新**
+
+目前已经实现编译ubuntu-online-account的支持了.
+需要使用`cmake .. -DUOA=On`开启
