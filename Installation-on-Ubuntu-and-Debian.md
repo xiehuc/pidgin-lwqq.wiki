@@ -6,6 +6,12 @@
 
 Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above.
 
+### Ubuntu online account
+
+For 12.10(quantal) and above, install the following package to enable the support for Ubuntu online account
+
+    $ sudo apt-get install account-plugin-webqq
+
 ## Install on Debian via PPA
 
 First, manually add the PPA. For debian squeeze, you can replace VERSION with lucid or natty. For wheezy/sid, you need precise or quantal.
