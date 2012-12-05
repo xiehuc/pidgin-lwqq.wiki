@@ -24,9 +24,7 @@ Please note that the compilation requires libpurple>=2.8. And it's recommended t
     $ make
     $ sudo make install
 
-If you want to install it into /usr instead of /usr/local, replace the previous cmake command as follows
-
-    $ cmake -DCMAKE_INSTALL_PREFIX=/usr ..
+Note: *you didn't need to configure out CMAKE_INSTALL_PREFIX macro.because pidgin-lwqq would detect what's path of libpurple plugin.*
 
 If you want to enable Ubuntu online account support, replace the previous cmake command as follows
 
