@@ -5,10 +5,10 @@
 
 输入以下内容.
 
-   [ConnectionManager]
-   BusName=org.freedesktop.Telepathy.ConnectionManager.haze
-   ObjectPath=/org/freedesktop/Telepathy/ConnectionManager/haze
-   
-   [Protocol webqq]
-   param-account=s required
-   param-password=s required
+    [ConnectionManager]
+    BusName=org.freedesktop.Telepathy.ConnectionManager.haze
+    ObjectPath=/org/freedesktop/Telepathy/ConnectionManager/haze
+    
+    [Protocol webqq]
+    param-account=s required
+    param-password=s required
