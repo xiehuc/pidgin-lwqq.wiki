@@ -12,6 +12,10 @@ If you want to enable the support for Ubuntu online account, also install
 
     $ sudo apt-get install libaccount-plugin-1.0-dev libaccounts-glib-dev empathy
 
+If you want to enable libev, also install libev package. On Ubuntu/Debian,
+
+    $ sudo apt-get install libev-dev
+
 Please note that the compilation requires libpurple>=2.8. And it's recommended to have curl>=7.22.0 to make the picture sending/receiving works as expected.    
 
 ## Build and install
@@ -29,3 +33,7 @@ Note: *you didn't need to configure out CMAKE_INSTALL_PREFIX macro.because pidgi
 If you want to enable Ubuntu online account support, replace the previous cmake command as follows
 
     $ cmake -DUOA=On ..
+
+If you want to enable libev, us
+
+    $ cmake -DWITH_LIBEV=ON ..
