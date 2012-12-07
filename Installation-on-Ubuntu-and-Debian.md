@@ -6,6 +6,10 @@
 
 Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above.
 
+For debugging,
+
+    $ sudo apt-get install pidgin-lwqq-dbg
+
 ### Ubuntu online account
 
 For 12.10(quantal) and above, install the following package to enable the support for Ubuntu online account
@@ -26,5 +30,9 @@ Then install via
 
     $ sudo apt-get update
     $ sudo apt-get install pidgin-lwqq
+
+For debugging,
+
+    $ sudo apt-get install pidgin-lwqq-dbg
 
 This PPA is provided by lainme <lainme993@gmail.com>, feel free to contact if you have questions or suggestions.
