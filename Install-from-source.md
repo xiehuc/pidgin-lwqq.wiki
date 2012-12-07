@@ -2,19 +2,19 @@
 
 Install the following packages (Note that the package names may be different on your distribution)
 
-    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package)
+    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package) libdev(optional, dev package)
 
 On Ubuntu/Debian, you can use the followings
     
     $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev libpurple-dev libsqlite3-dev
 
+If you want to enable libev, also install
+
+    $ sudo apt-get install libev-dev
+
 If you want to enable the support for Ubuntu online account, also install
 
     $ sudo apt-get install libaccount-plugin-1.0-dev libaccounts-glib-dev empathy
-
-If you want to enable libev, also install libev package. On Ubuntu/Debian,
-
-    $ sudo apt-get install libev-dev
 
 Please note that the compilation requires libpurple>=2.8. And it's recommended to have curl>=7.22.0 to make the picture sending/receiving works as expected.    
 
