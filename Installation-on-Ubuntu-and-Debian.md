@@ -1,20 +1,33 @@
 ## Install on Ubuntu via PPA
 
+Add repository and update
+
     $ sudo add-apt-repository ppa:lainme/pidgin-lwqq
     $ sudo apt-get update
-    $ sudo apt-get install libpurple0 pidgin-lwqq
 
-Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above.
+### Stable version
+
+Install the pidgin-lwqq package
+
+    $ sudo apt-get install libpurple0 pidgin-lwqq
 
 For debugging,
 
     $ sudo apt-get install pidgin-lwqq-dbg
 
-### Ubuntu online account
-
-For 12.10(quantal) and above, install the following package to enable the support for Ubuntu online account
+For Ubuntu online account support,
 
     $ sudo apt-get install account-plugin-webqq
+
+Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above.
+
+### Unstable version
+
+If you want to test new functionalities of pidgin-lwqq, install the unstable version, which corresponding to the preview branch
+
+    $ sudo apt-get install libpurple0 pidgin-lwqq-unstable
+    $ sudo apt-get install account-plugin-webqq-unstable # Ubuntu online account
+    $ sudo apt-get install pidgin-lwqq-unstable-dbg # debugging symbols
 
 ## Install on Debian via PPA
 
@@ -26,13 +39,10 @@ and retrieve the key via
 
     $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 949045F5 
 
-Then install via
+Then update
 
     $ sudo apt-get update
-    $ sudo apt-get install pidgin-lwqq
 
-For debugging,
-
-    $ sudo apt-get install pidgin-lwqq-dbg
+Other steps are the same as Ubuntu.
 
 This PPA is provided by lainme <lainme993@gmail.com>, feel free to contact if you have questions or suggestions.
