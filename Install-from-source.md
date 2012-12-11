@@ -2,15 +2,11 @@
 
 Install the following packages (Note that the package names may be different on your distribution)
 
-    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package) libdev(optional, dev package)
+    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package) libdev(dev package)
 
 On Ubuntu/Debian, you can use the followings
     
-    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev libpurple-dev libsqlite3-dev
-
-If you want to enable libev, also install
-
-    $ sudo apt-get install libev-dev
+    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev libpurple-dev libsqlite3-dev libev-dev
 
 If you want to enable the support for Ubuntu online account, also install
 
@@ -33,7 +29,3 @@ Note: *you didn't need to configure out CMAKE_INSTALL_PREFIX macro.because pidgi
 If you want to enable Ubuntu online account support, replace the previous cmake command as follows
 
     $ cmake -DUOA=On ..
-
-If you want to enable libev, us
-
-    $ cmake -DWITH_LIBEV=ON ..
