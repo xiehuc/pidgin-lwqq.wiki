@@ -6,6 +6,7 @@
 * [在Ubuntu/Debian上安装](https://github.com/xiehuc/pidgin-lwqq/wiki/在-Ubuntu-和-Deiban-上安装)
 
 ## FAQ
+* [从旧版本升级](https://github.com/xiehuc/pidgin-lwqq/wiki/Update-from-Old-Version)
 * [测试计划免责申明](https://github.com/xiehuc/pidgin-lwqq/wiki/preview-project)
 * [如何调试](https://github.com/xiehuc/pidgin-lwqq/wiki/How-To-Debug)
 * [ubuntu 12.10 在线帐户](https://github.com/xiehuc/pidgin-lwqq/wiki/gnome3.6-ubuntu-online-account)
