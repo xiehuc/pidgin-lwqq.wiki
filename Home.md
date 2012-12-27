@@ -5,6 +5,9 @@
 * [从源代码安装](https://github.com/xiehuc/pidgin-lwqq/wiki/从源代码安装)
 * [在Ubuntu/Debian上安装](https://github.com/xiehuc/pidgin-lwqq/wiki/在-Ubuntu-和-Deiban-上安装)
 
+## User Guide
+* [简易使用教程]https://github.com/xiehuc/pidgin-lwqq/wiki/simple-user-guide
+
 ## FAQ
 * [从旧版本升级](https://github.com/xiehuc/pidgin-lwqq/wiki/Update-from-Old-Version)
 * [测试计划免责申明](https://github.com/xiehuc/pidgin-lwqq/wiki/preview-project)
