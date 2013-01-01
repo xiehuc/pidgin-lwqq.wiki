@@ -9,6 +9,7 @@
 * [简易使用教程](https://github.com/xiehuc/pidgin-lwqq/wiki/simple-user-guide)
 
 ## FAQ
+* [已知问题](wiki/Known-Issue)
 * [从旧版本升级](https://github.com/xiehuc/pidgin-lwqq/wiki/Update-from-Old-Version)
 * [测试计划免责申明](https://github.com/xiehuc/pidgin-lwqq/wiki/preview-project)
 * [如何调试](https://github.com/xiehuc/pidgin-lwqq/wiki/How-To-Debug)
