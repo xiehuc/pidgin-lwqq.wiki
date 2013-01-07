@@ -7,10 +7,10 @@ HOW TO DEBUG
 
     git clone git://github.com/xiehuc/pidgin-lwqq.git
 
-然后需要满足编译的时候带有-g标识.
+然后需要满足编译的时候带有-g标识.VERBOSE可以打开大部分控制台输出
 
     mkdir build;cd build
-    cmake .. -DCMAKE_BUILD_TYPE=Debug
+    cmake .. -DCMAKE_BUILD_TYPE=Debug -DVERBOSE=2
     make
     sudo make install
 
