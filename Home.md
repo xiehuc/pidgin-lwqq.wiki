@@ -15,3 +15,6 @@
 * [如何调试](https://github.com/xiehuc/pidgin-lwqq/wiki/How-To-Debug)
 * [ubuntu 12.10 在线帐户](https://github.com/xiehuc/pidgin-lwqq/wiki/gnome3.6-ubuntu-online-account)
 * [Empathy点登录没反映](https://github.com/xiehuc/pidgin-lwqq/wiki/empathy%E7%82%B9%E7%99%BB%E5%BD%95%E6%B2%A1%E5%8F%8D%E6%98%A0%E7%9A%84%E7%9C%8B%E8%BF%99%E9%87%8C)
+
+## TODO
+* [TODO list](wiki/todo)
