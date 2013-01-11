@@ -5,3 +5,4 @@
 * 取消文件传输
 * 在临时会话中禁用input notify
 * 整理错误号
+* relogin
