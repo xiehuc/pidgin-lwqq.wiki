@@ -15,16 +15,17 @@ HOW TO DEBUG
     sudo make install
 
 VERBOSE的输出等级分为下面5类:
-0---无输出
-1---常规信息输出(一些错误提示)
-2---poll信息输出
-3---所有的请求输出(url,post,response)
-4---timeout输出(不是超时,可以认为是curl的时间片)
-5---extra输出(输出当前活跃的url)
+   0---无输出
+   1---常规信息输出(一些错误提示)
+   2---poll信息输出
+   3---所有的请求输出(url,post,response)
+   4---timeout输出(不是超时,可以认为是curl的时间片)
+   5---extra输出(输出当前活跃的url)
 
 安装debug版本。
 
 2.带gdb运行
+----------
 
 然后运行
 
