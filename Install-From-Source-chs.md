@@ -2,7 +2,7 @@
 
 安装下列软件包(注意你的发行版可能使用与此不同的包名)
 
-    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) libev(开发包）
+    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) libev(开发包) zlib(开发包)
 
 在 Ubuntu/Debian 上，可以用以下命令安装
     
