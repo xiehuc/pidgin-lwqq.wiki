@@ -2,7 +2,7 @@
 
 Install the following packages (Note that the package names may be different on your distribution)
 
-    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package) libev(dev package)
+    gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) sqlite3(dev package) libev(dev package) zlib(dev package)
 
 On Ubuntu/Debian, you can use the followings
     
