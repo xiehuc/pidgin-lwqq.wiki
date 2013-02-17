@@ -6,7 +6,8 @@
 
 在 Ubuntu/Debian 上，可以用以下命令安装
     
-    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev libpurple-dev libsqlite3-dev libev-dev
+    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
+      libpurple-dev libsqlite3-dev libev-dev
 
 如果想启用 Ubuntu 在线账户支持，同时安装
 
@@ -29,3 +30,5 @@
 如果你想启用 Ubuntu 在线账户支持，使用下面命令取代之前的 cmake 命令
 
     $ cmake -DUOA=On ..
+
+其他编译选项可以参考README.md文件
