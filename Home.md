@@ -2,6 +2,7 @@
 * [Install from source](wiki/Install-from-source)
 * [Installation on Ubuntu and Debian](wiki/Installation-on-Ubuntu-and-Debian)
 * [Installation on Arch Linux](wiki/Installation-on-Arch-Linux)
+* [Installation on openSUSE](wiki/Installation-on-openSUSE)
 * [从源代码安装](wiki/Install-From-Source-chs)
 * [在Ubuntu/Debian上安装](wiki/Installation-on-Ubuntu-and-Debian-chs)
 
