@@ -4,7 +4,8 @@
 * [Installation on Arch Linux](wiki/Installation-on-Arch-Linux)
 * [Installation on openSUSE](wiki/Installation-on-openSUSE)
 * [从源代码安装](wiki/Install-From-Source-chs)
-* [在Ubuntu/Debian上安装](wiki/Installation-on-Ubuntu-and-Debian-chs)
+* [在 Ubuntu/Debian 上安装](wiki/Installation-on-Ubuntu-and-Debian-chs)
+* [在 openSUSE 上安装](wiki/Installation-on-openSUSE-chs)
 
 ## User Guide
 * [简易使用教程](wiki/simple-user-guide)
