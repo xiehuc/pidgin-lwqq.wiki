@@ -11,6 +11,7 @@
 * [简易使用教程](wiki/simple-user-guide)
 
 ## FAQ
+* [FAQ](wiki/FAQ)
 * [已知问题](wiki/Known-Issue)
 * [从旧版本升级](wiki/Update-from-Old-Version)
 * [测试计划免责申明](wiki/preview-project)
