@@ -8,3 +8,4 @@
 * relogin
 * <del>重点整理发送接受文件</del>
 * 利用直写log的半屏蔽
+* 添加KDE accounts的支持
