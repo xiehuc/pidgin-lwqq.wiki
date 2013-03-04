@@ -29,9 +29,8 @@ VERBOSE的输出等级分为下面5类:
 2.带gdb运行
 ----------
 
-然后运行
-
-    $gdb pidgin
+然后请运行源代码包里面的debug.sh,它设定了一些gdb的flags.
+主要是不要拦截开启了SSL之后的SIGPIPE信号.
 
 会有如图的消息:
 
