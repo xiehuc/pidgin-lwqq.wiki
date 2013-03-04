@@ -44,5 +44,3 @@ Then update
     $ sudo apt-get update
 
 Other steps are the same as Ubuntu.
-
-This PPA is provided by lainme <lainme993@gmail.com>, feel free to contact if you have questions or suggestions.
