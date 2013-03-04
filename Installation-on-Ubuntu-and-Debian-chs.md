@@ -43,5 +43,3 @@
     $ sudo apt-get update
 
 之后的方法和 Ubuntu 一样。
-
-如果你有任何问题或建议，请联系 lainme <lainme993@gmail.com>
