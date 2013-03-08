@@ -10,3 +10,4 @@
 * 利用直写log的半屏蔽
 * 添加KDE accounts的支持
 * 在超多好友的情况下.优化第一次读取.减少crash.
+* 简化lwqq http数据结构
