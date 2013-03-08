@@ -3,7 +3,7 @@ HOW TO DEBUG
 
 1.编译带调试信息
 --------------
-因为从ppa上安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.（注：目前PPA版本已经包含了调试信息，包名为pidgin-lwqq-dbg）
+因为从ppa上安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
 
     git clone git://github.com/xiehuc/pidgin-lwqq.git
 
