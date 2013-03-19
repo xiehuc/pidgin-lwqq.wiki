@@ -9,6 +9,7 @@
 
 ## User Guide
 * [简易使用教程](wiki/simple-user-guide)
+* [Recommend Plugins](wiki/Recommend-Plugin)
 
 ## FAQ
 * [FAQ](wiki/FAQ)
