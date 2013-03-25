@@ -10,7 +10,7 @@
 ## User Guide
 * [简易使用教程](wiki/simple-user-guide)
 * [Recommend Plugins](wiki/Recommend-Plugin)
-* [版本统计](wiki/version-statics)
+* [版本统计](wiki/version-statistics)
 
 ## FAQ
 * [FAQ](wiki/FAQ)
