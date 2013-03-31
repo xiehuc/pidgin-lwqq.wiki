@@ -13,3 +13,4 @@
 * 简化lwqq http数据结构
 * 屏蔽群使用不定长字符串.
 * telepathy-lwqq开坑
+* 增大一些timeout
