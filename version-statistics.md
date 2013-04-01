@@ -6,3 +6,4 @@
 地址:http://pidginlwqq.sinaapp.com/statics.php  
 POST:v=[version]
 
+版本统计可以任何时候在pidgin的账户菜单的高级选项卡中关闭.
