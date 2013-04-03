@@ -1,5 +1,8 @@
-pidgin with gnome-shell:
-gnome-shell-extension-pidgin; install from your distributation source.
+Recommand
+----------
+
+**gnome-shell-extension-pidgin** : please find in your distributation package manager.
+
 
 Conflict
 ---------
