@@ -7,4 +7,4 @@ A: 在高级选项卡之中有一个不使用Expected 100选项.可以试一下,
 
 ### Q:图片无法显示(#153) ###
 图片无法显示（但是图片下载目录里存在图片）    
-A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示
+A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示，参考 https://github.com/xiehuc/pidgin-lwqq/issues/153
