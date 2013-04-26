@@ -9,6 +9,7 @@
 
 ## User Guide
 * [简易使用教程](wiki/simple-user-guide)
+* [gnome集成聊天](wiki/gnome3-support)
 * [Recommend Plugins](wiki/Recommend-Plugin)
 * [版本统计](wiki/version-statistics)
 
