@@ -31,7 +31,7 @@ If you want to test new functionalities of pidgin-lwqq, install the unstable ver
 
 ## Install on Debian via PPA
 
-First, manually add the PPA. For debian squeeze, you can replace VERSION with lucid or natty. For wheezy/sid, you need precise or quantal.
+First, manually add the PPA. For debian squeeze, you can replace VERSION with lucid. For wheezy/sid, you need precise or quantal.
 
     deb http://ppa.launchpad.net/lainme/pidgin-lwqq/ubuntu VERSION main
 
