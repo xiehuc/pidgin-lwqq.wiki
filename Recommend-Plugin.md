@@ -5,8 +5,7 @@ Recommand
 
 **pidgin-gnome-keyring** : save your password in safe place.[link](https://code.google.com/p/pidgin-gnome-keyring/)
 
+**librecent.so** : provide recent contact function.[link](https://github.com/interskh/Recent-Contacts-Plugin-for-Pidgin)
 
 Conflict
 ---------
-
-**librecent.so** : https://github.com/interskh/Recent-Contacts-Plugin-for-Pidgin
