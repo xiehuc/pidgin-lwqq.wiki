@@ -31,7 +31,7 @@
 
 ## 通过 PPA 在 Debian 上安装
 
-对 Debian，手动添加 PPA。对于 squeeze， 将 VERSION 替换为 lucid 或 natty。对于 wheezy/sid，你需要 precise 或是 quantal。 
+对 Debian，手动添加 PPA。对于 squeeze， 将 VERSION 替换为 lucid。对于 wheezy/sid，你需要 precise 或是 quantal。 
 
     deb http://ppa.launchpad.net/lainme/pidgin-lwqq/ubuntu VERSION main
 
