@@ -7,5 +7,9 @@ Recommand
 
 **librecent.so** : provide recent contact function.[link](https://github.com/interskh/Recent-Contacts-Plugin-for-Pidgin)
 
+**purple-events** : required by purple-notify+ [link](http://purple-events.sardemff7.net/)
+
+**libnotify+** : much stronger notify ability . can notify chat message [link](http://projects.sardemff7.net/purple-libnotify-plus/)
+
 Conflict
 ---------
