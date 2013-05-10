@@ -11,5 +11,7 @@ Recommand
 
 **libnotify+** : much stronger notify ability . can notify chat message [link](http://projects.sardemff7.net/purple-libnotify-plus/)
 
+**pidgin-sendscreenshot** : provide screenshot send function .[link](https://github.com/clickbeetle/pidgin-sendscreenshot/)
+
 Conflict
 ---------
