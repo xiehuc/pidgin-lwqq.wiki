@@ -25,6 +25,8 @@
 也可以直接在[这里](https://github.com/kagesenshi/gnome-shell-extensions-pidgin)下载啦。
 安装过程就不用说了。
 
+该插件是使用dbus通信的，所以要在pidgin的插件中开启`dbus示例`这个插件才行。
+
 ### 其他设置 ###
 
 因为已经使用gnome3的继承聊天了，会和以前的通知机制冲突，
