@@ -22,7 +22,11 @@
 对于ubuntu，有一个webupd8team/gnome3的PPA里面有，
 不过PPA速度比较坑爹啊。
 
-也可以直接在[这里](https://github.com/kagesenshi/gnome-shell-extensions-pidgin)下载啦。
+也可以直接在下面下载。
+
+*  [for gnome 3.6](https://github.com/thedeadparrot/gnome-shell-extensions-pidgin)
+*  [for gnome 3.4](https://github.com/kagesenshi/gnome-shell-extensions-pidgin)
+
 安装过程就不用说了。
 
 该插件是使用dbus通信的，所以要在pidgin的插件中开启`dbus示例`这个插件才行。
