@@ -15,6 +15,12 @@
 
 注意编译需要 libpurple>=2.8。推荐使用 curl>=7.22.0，否则图片收发可能有问题。
 
+在 Fedora 上，可以用以下命令安装
+
+    $ sudo yum install gcc g++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
+      sqlite-devel libev-devel zlib-devel
+
+
 ## 编译安装
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
