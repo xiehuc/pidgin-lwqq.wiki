@@ -16,6 +16,11 @@ If you want to enable the support for Ubuntu online account, also install
 
 Please note that the compilation requires libpurple>=2.8. And it's recommended to have curl>=7.22.0 to make the picture sending/receiving works as expected.    
 
+On Fedora, you can use the followings
+
+    $ sudo yum install gcc g++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
+      sqlite-devel libev-devel zlib-devel
+
 ## Build and install
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
