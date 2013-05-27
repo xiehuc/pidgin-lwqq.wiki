@@ -18,7 +18,7 @@ Please note that the compilation requires libpurple>=2.8. And it's recommended t
 
 On Fedora, you can use the followings
 
-    $ sudo yum install gcc g++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
+    $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
       sqlite-devel libev-devel zlib-devel
 
 ## Build and install
