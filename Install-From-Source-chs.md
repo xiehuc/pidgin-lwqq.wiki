@@ -17,7 +17,7 @@
 
 在 Fedora 上，可以用以下命令安装
 
-    $ sudo yum install gcc g++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
+    $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
       sqlite-devel libev-devel zlib-devel
 
 
