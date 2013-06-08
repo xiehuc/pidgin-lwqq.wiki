@@ -21,6 +21,9 @@ A： 推荐在pidgin的首选项的会话面板中设置。
 
 style是(BOLD|ITALIC|UNDERLINE)的Flag，7就是0111，三个都启用。
 
+### Q:如何在finch下输入验证码 ###
+A: 验证码都会存放在/tmp/lwqq/[qqnum]下面。所以可以通过外界读取它，然后再输入进入finch
+
 ### Q:图片无法显示(#153) ###
 图片无法显示（但是图片下载目录里存在图片）    
 A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示，参考 https://github.com/xiehuc/pidgin-lwqq/issues/153
