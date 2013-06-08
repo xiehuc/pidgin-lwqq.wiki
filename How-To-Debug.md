@@ -10,9 +10,12 @@ HOW TO DEBUG
 然后需要满足编译的时候带有-g标识.VERBOSE可以打开大部分控制台输出
 
     mkdir build;cd build
-    cmake .. -DCMAKE_BUILD_TYPE=Debug -DVERBOSE=3
+    cmake .. -DCMAKE_BUILD_TYPE=Debug
     make
     sudo make install
+
+0.1版本以后的VERBOSE改为了动态选项，
+需要在pidgin的帐号面板的高级中设置`Verbose`或者`输出等级`
 
 VERBOSE的输出等级分为下面5类:
 
