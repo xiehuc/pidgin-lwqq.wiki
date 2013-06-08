@@ -8,6 +8,17 @@ A: 进入pidgin的首选项-会话，点击“默认格式”下的“字体”-
 A: 在高级选项卡之中有一个不使用Expected 100选项.可以试一下,
 这个只是针对于一些开了HTTP缓存服务器的环境(如学校).服务器不支持Expected100,所以无法中转的情况.
 
+### Q:如何设置默认字体样式 ###
+A： 推荐在pidgin的首选项的会话面板中设置。  
+实际上，也可以直接设置lwqq的默认样式，但是不提供UI界面，要界面的话使用上面的方法。
+方法是通过sqlite3直接写入数据库相应的数值。需要有SQL经验，下面是一个简单的样例：
+    $ sqlite3 ~/.config/lwqq/[qqnum].db
+    sqlite>insert into pairs (key,value) values ("f_family","微软雅黑");
+    sqlite>insert into pairs (key,value) values ("f_size","13");
+    sqlite>insert into pairs (key,value) values ("f_style","7");
+    sqlite>.quit
+style是(BOLD|ITALIC|UNDERLINE)的Flag，7就是0111，三个都启用。
+
 ### Q:图片无法显示(#153) ###
 图片无法显示（但是图片下载目录里存在图片）    
 A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示，参考 https://github.com/xiehuc/pidgin-lwqq/issues/153
