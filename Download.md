@@ -1,3 +1,6 @@
+0.1e
+-----
+
 ### rpm (opensuse/fedora) ###
 * [64bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/x86_64/pidgin-lwqq-1.0e.fix3-17.1.x86_64.rpm)
 * [32bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/i586/pidgin-lwqq-1.0e.fix3-17.1.i586.rpm)
