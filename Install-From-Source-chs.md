@@ -38,3 +38,7 @@
     $ cmake -DUOA=On ..
 
 其他编译选项可以参考README.md文件
+
+## 调试
+
+拷贝libwebqq.so到～/.purple/plugins/目录
