@@ -3,7 +3,16 @@ HOW TO DEBUG
 
 1.编译带调试信息
 --------------
-因为从ppa上安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
+
+### 使用Ubuntu的PPA的 ###
+
+只需要安装带有debug信息的包即可
+
+    sudo apt-get install pidgin-lwqq-dbg
+
+### 其它安装方式 ###
+
+因为一般从源中安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
 
     git clone git://github.com/xiehuc/pidgin-lwqq.git
 
@@ -14,7 +23,7 @@ HOW TO DEBUG
     make
     sudo make install
 
-0.1版本以后的VERBOSE改为了动态选项，
+**注意**:0.1版本以后的VERBOSE改为了动态选项，
 需要在pidgin的帐号面板的高级中设置`Verbose`或者`输出等级`
 
 VERBOSE的输出等级分为下面5类:
