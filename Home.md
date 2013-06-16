@@ -1,4 +1,5 @@
 ## Installation
+* [Download](wiki/Download)
 * [Install from source](wiki/Install-from-source)
 * [Installation on Ubuntu and Debian](wiki/Installation-on-Ubuntu-and-Debian)
 * [Installation on Arch Linux](wiki/Installation-on-Arch-Linux)
