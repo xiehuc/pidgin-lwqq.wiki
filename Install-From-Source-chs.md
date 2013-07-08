@@ -25,6 +25,8 @@
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
     $ cd pidgin-lwqq
+    $ git submodule init
+    $ git submodule update
     $ mkdir build
     $ cd build
     $ cmake ..
