@@ -1,30 +1,12 @@
-HOW TO DEBUG
-============
+调试主要需要的数据分为2类情况，1种是verbose，也就是通常的日志信息。这个无需重新编译，设置简单，可以查看很多http通信的细节。
+另外一种是backtrack，这个只是用来当程序崩溃时使用的手段
 
-1.编译带调试信息
---------------
+提交verbose信息
+----------------
 
-### 使用Ubuntu的PPA的 ###
+(**在0.1版本以后**)需要在pidgin的帐号面板的高级中设置`Verbose`或者`输出等级`
 
-只需要安装带有debug信息的包即可
-
-    sudo apt-get install pidgin-lwqq-dbg
-
-### 其它安装方式 ###
-
-因为一般从源中安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
-
-    git clone git://github.com/xiehuc/pidgin-lwqq.git
-
-然后需要满足编译的时候带有-g标识.VERBOSE可以打开大部分控制台输出
-
-    mkdir build;cd build
-    cmake .. -DCMAKE_BUILD_TYPE=Debug
-    make
-    sudo make install
-
-**注意**:0.1版本以后的VERBOSE改为了动态选项，
-需要在pidgin的帐号面板的高级中设置`Verbose`或者`输出等级`
+(**在0.1版本之前**)需要编译时指定参数`cmake .. -DVERBOSE=3`
 
 VERBOSE的输出等级分为下面5类:
 
@@ -36,10 +18,69 @@ VERBOSE的输出等级分为下面5类:
     5---extra输出(输出当前活跃的url),timeout输出(不是超时,可以认为是curl的时间片)
 
 一般是选择3,在调试图片和离线文件传输问题的时候需要打开到4.
+
+之后重启pidgin，在终端下直接输入pidgin运行，可以在控制台中看到verbose信息，如下所示，是登录的时候的输出
+
+    xiehuc:~$ pidgin -f
+    [login stage 1:get webqq version]
+    
+    https://ssl.ptlogin2.qq.com/check?uin=××××××××&appid=1003903
+    [Jul 12 07:44:36] ERROR[8245]: type.c:507 lwqq_set_cookie: 
+    	No this cookie:confirmuin
+    Get response verify code: ptui_checkVC('0','!YLU','\x00\x00\x00\x00\x14\xe4\x63\x95');
+    Verify code: !YLU
+    Get verify code OK
+    https://ssl.ptlogin2.qq.com/login?u=×××××××××&p=1592182301FA3BE2FA18012E8A9625FF&verifycode=!YLU&webqq_type=10&remember_uin=1&aid=1003903&login2qq=1&u1=http%3A%2F%2Fweb.qq.com%2Floginproxy.html%3Flogin2qq%3D1%26webqq_type%3D10&h=1&ptredirect=0&ptlang=2052&from_ui=1&pttype=1&dumy=&fp=loginerroralert&action=2-11-7438&mibao_css=m_webqq&t=1&g=1
+    [Jul 12 07:44:36] ERROR[8245]: type.c:507 lwqq_set_cookie: 
+    	No this cookie:superuin
+    [Jul 12 07:44:36] ERROR[8245]: type.c:507 lwqq_set_cookie: 
+    	No this cookie:superkey
+    [Jul 12 07:44:36] ERROR[8245]: type.c:507 lwqq_set_cookie: 
+    	No this cookie:ETK
+    [Jul 12 07:44:36] ERROR[8245]: type.c:507 lwqq_set_cookie: 
+    	No this cookie:airkey
+    ptuiCB('0','0','http://web.qq.com/loginproxy.html?login2qq=1&webqq_type=10','0','登录成功！', '××××××××');
+    
+    r=%7B%22status%22%3A%22online%22%2C%22ptwebqq%22%3A%2273bf869ffeb6e7d74b21c496fa8028ba1548cca541d44d514c6b263c6dcb872e%22%2C%22passwd_sig%22%3A%22%22%2C%22clientid%22%3A%2230422779%22%2C%20%22psessionid%22%3Anull%7D
+    {"retcode":0,"result":{"uin":××××××××,"cip":1858037536,"index":1075,"port":47943,"status":"online","vfwebqq":"4be2a95c0b69dd8a41abc296a324ec6ac0361a28badf825f02e02229aaff895c9f781c079845f81f","psessionid":"8368046764001d636f6e6e7365727665725f77656271714031302e3133392e372e3136300000482600001f7e026e04009563e4146d0000000a407279477673573143326d000000284be2a95c0b69dd8a41abc296a324ec6ac0361a28badf825f02e02229aaff895c9f781c079845f81f","user_state":0,"f":0}}
+
+    r={"h":"hello","hash":"0406525309040954575657065006560706530104530108045653090307085750030506095056510005035406055700010152045200070056065152500805035645514642455F4055135042475E40","vfwebqq":"4be2a95c0b69dd8a41abc296a324ec6ac0361a28badf825f02e02229aaff895c9f781c079845f81f"}
+    http://s.web2.qq.com/api/get_user_friends2
+    https://d.web2.qq.com/channel/get_online_buddies2?clientid=30422779&psessionid=8368046764001d636f6e6e7365727665725f77656271714031302e3133392e372e3136300000482600001f7e026e04009563e4146d0000000a407279477673573143326d000000284be2a95c0b69dd8a41abc296a324ec6ac0361a28badf825f02e02229aaff895c9f781c079845f81f
+
+**事实上，也完全可以通过把日志写入文件，然后让在贴issue的时候附带文件，但是这样是以增加程序的额外开销为代价的，并且，自己手工复制的时候，可以隐去一些隐私信息。所以最后还是决定不通过这种方式。**
+
+提交backtrace
+--------------
+
+###1. 开启编译参数###
+
+backtrace信息必须要求使用编译时带-g参数编译的，所以有两种方式：
+
+1. 使用Ubuntu的PPA的
+只需要安装带有debug信息的包即可
+
+    sudo apt-get install pidgin-lwqq-dbg
+
+2. 手工编译方式
+因为一般从源中安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
+
+    git clone git://github.com/xiehuc/pidgin-lwqq.git
+
+然后需要满足编译的时候带有-g标识.VERBOSE可以打开大部分控制台输出
+
+    mkdir build;cd build
+    cmake .. -DCMAKE_BUILD_TYPE=Debug
+    make
+    sudo make install
+
 安装debug版本。
 
-2.带gdb运行
-----------
+### 2.带gdb运行 ###
+
+主要是为了获取backtrace，事实上，可以通过生成core dump，并且直接发给我文件来完成。但是coredump有些很大，200MB左右，并不适合网络传输.所以最后还是直接贴出来的方式比较好.
+
+**backtrace和具体的程序的版本相关,需要提交时附带git的commit号**
 
 然后请运行源代码包里面的debug.sh,它设定了一些gdb的flags.
 主要是不要拦截开启了SSL之后的SIGPIPE信号.
