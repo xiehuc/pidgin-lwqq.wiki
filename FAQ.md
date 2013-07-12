@@ -32,6 +32,6 @@ A: 验证码都会存放在/tmp/lwqq/[qqnum]下面。所以可以通过外界读
 
 ### Q:图片无法显示(#153) ###
 图片无法显示（但是图片下载目录里存在图片）    
-A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示，参考 https://github.com/xiehuc/pidgin-lwqq/issues/153
-A: 把“显示消息的格式”等几个选择勾选，在插件里只保留几个不得不用的，其他全部取消。
-A: 反正大部分情况是某个插件导致的.
+A: 試下關掉一個叫"Conversation Colors"的插件看看圖片能否正常顯示，参考 https://github.com/xiehuc/pidgin-lwqq/issues/153  
+A: 把“显示消息的格式”等几个选择勾选，在插件里只保留几个不得不用的，其他全部取消。  
+A: 反正大部分情况是某个插件导致的.  
