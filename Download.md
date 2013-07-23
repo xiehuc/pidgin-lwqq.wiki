@@ -1,12 +1,15 @@
-0.1e
------
+### 0.2a ###
 
-### rpm (opensuse/fedora) ###
-* [64bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/x86_64/pidgin-lwqq-1.0e.fix3-17.1.x86_64.rpm)
-* [32bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/i586/pidgin-lwqq-1.0e.fix3-17.1.i586.rpm)
+* [windows](http://www.kuaipan.cn/file/id_25315138538046709.htm)
 
-### deb (debain/ubuntu) ###
-* [64bit](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_amd64.deb)
-* [32bit](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_i386.deb)
-* [64bit(dbg)](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq-dbg_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_amd64.deb)
-* [32bit(dbg)](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq-dbg_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_i386.deb)
+### 0.1e ###
+
+* rpm (opensuse/fedora) :
+[64bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/x86_64/pidgin-lwqq-1.0e.fix3-17.1.x86_64.rpm)
+[32bit](http://download.opensuse.org/repositories/home:/maoyaotang1:/pidgin-lwqq/openSUSE_12.3/i586/pidgin-lwqq-1.0e.fix3-17.1.i586.rpm)
+
+* deb (debain/ubuntu) :
+[64bit](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_amd64.deb)
+[32bit](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_i386.deb)
+[64bit(dbg)](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq-dbg_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_amd64.deb)
+[32bit(dbg)](https://launchpad.net/~lainme/+archive/pidgin-lwqq/+files/pidgin-lwqq-dbg_0.1-e%2Bgit201305160909.8933939-1~lainme~raring_i386.deb)
