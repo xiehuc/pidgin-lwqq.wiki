@@ -58,6 +58,7 @@ Build On Windows
     cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=`lwqq_root/win32-dev`的绝对路径 -DNLS=Off
     make
 
+绝对不要开NLS，在mingw编译下引用intl库会加载libgcc_s_dw2-1.dll 这会导致退出的时候的异常错误。
 最后,就可以在`build/src`目录下获得libwebqq.dll
 
 ### install ###
