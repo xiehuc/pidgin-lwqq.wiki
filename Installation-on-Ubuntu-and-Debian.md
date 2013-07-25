@@ -9,29 +9,22 @@ Add repository and update
 
 Install the pidgin-lwqq package
 
-    $ sudo apt-get install libpurple0 pidgin-lwqq
+    $ sudo apt-get install pidgin-lwqq
 
 For debugging,
 
     $ sudo apt-get install pidgin-lwqq-dbg
-
-For Ubuntu online account support,
-
-    $ sudo apt-get install account-plugin-webqq
-
-Note: the pidgin-lwqq package donesn't strictly force the pidgin version>=2.8.0 on Ubuntu, you need to upgrade libpurple0 explictly as shown above.
 
 ### Unstable version
 
 If you want to test new functionalities of pidgin-lwqq, install the unstable version, which corresponding to the preview branch
 
     $ sudo apt-get install libpurple0 pidgin-lwqq-unstable
-    $ sudo apt-get install account-plugin-webqq-unstable # Ubuntu online account
     $ sudo apt-get install pidgin-lwqq-unstable-dbg # debugging symbols
 
 ## Install on Debian via PPA
 
-First, manually add the PPA. For debian squeeze, you can replace VERSION with lucid. For wheezy/sid, you need precise or quantal.
+First, manually add the PPA. Note that you need to change **VERSION** to an Ubuntu release that is closest to your Debian release, such as precise.
 
     deb http://ppa.launchpad.net/lainme/pidgin-lwqq/ubuntu VERSION main
 
