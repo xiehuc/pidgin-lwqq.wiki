@@ -32,7 +32,13 @@ Build On Linux
     $ make
     $ sudo make install
 
-注意: 之后的版本不再需要制定*CMAKE_INSTALL_PREFIX*宏. pidgin-lwqq会自动侦测libpurple的插件的路径.
+**注意:**
+
+1.  之后的版本不再需要制定*CMAKE_INSTALL_PREFIX*宏. pidgin-lwqq会自动侦测libpurple的插件的路径.
+2.  现在对于libev的依赖是可选的,因为一些系统如ubuntu的libcurl的dns查询是同步方式的,所以在网络环境差的时候容易
+    卡UI.libev能够有效的解决这种问题.但是鉴于平时测定单纯用libpurple的eventloop的效能也不算太差,所以libev使
+    用可选方式支持.即:如果系统上安装了libev,则开启支持,否则不开启.需要检测编译是提示的`With Libev`是`YES`还是
+    `NO`
 
 其他编译选项可以参考README.md文件
 
