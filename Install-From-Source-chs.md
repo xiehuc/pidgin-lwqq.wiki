@@ -42,6 +42,15 @@ Build On Linux
 
 其他编译选项可以参考README.md文件
 
+Build On Mac OSX
+-----------------
+
+1.  下载adium的源代码并且使用`xcodebuild -configuration Debug`来编译adium
+2.  使用brew安装sqlite3,zlib,curl的开发包
+3.  用xcode打开`pidgin-lwqq/adium/adium-lwqq.xcodeproj`然后编译。目录如下：
+    ├── adium
+    └── pidgin-lwqq
+
 Build On Windows
 ----------------
 
