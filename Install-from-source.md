@@ -11,6 +11,7 @@ On Ubuntu/Debian, you can use the followings
       libpurple-dev libsqlite3-dev libev-dev
 
 If you are installing from the dev branch, you might need to install the following additional package: 
+
     $ sudo apt-get install libmozjs185-dev
 
 If you want to enable the support for Ubuntu online account, also install
@@ -31,6 +32,7 @@ On Fedora, you can use the followings
     $ cd pidgin-lwqq
 
 If you are installing from the dev branch, you need to type in the following additional command:
+
     $ git checkout dev
 
     $ git submodule init
