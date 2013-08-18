@@ -10,6 +10,9 @@ On Ubuntu/Debian, you can use the followings
     $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
       libpurple-dev libsqlite3-dev libev-dev
 
+If you are installing from the dev branch, you might need to install the following additional package: 
+    $ sudo apt-get install libmozjs185-dev
+
 If you want to enable the support for Ubuntu online account, also install
 
     $ sudo apt-get install libaccount-plugin-1.0-dev libaccounts-glib-dev empathy
@@ -24,7 +27,12 @@ On Fedora, you can use the followings
 ## Build and install
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
+
     $ cd pidgin-lwqq
+
+If you are installing from the dev branch, you need to type in the following additional command:
+    $ git checkout dev
+
     $ git submodule init
     $ git submodule update
     $ mkdir build
@@ -40,3 +48,7 @@ If you want to enable Ubuntu online account support, replace the previous cmake 
     $ cmake -DUOA=On ..
 
 Other Flags can see README.md
+
+## Hint
+You can use checkinstall rather than "make install", you can uninstall the package easily that way round. Please refer to: 
+https://help.ubuntu.com/community/CheckInstall
