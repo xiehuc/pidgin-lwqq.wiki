@@ -25,6 +25,9 @@ On Fedora, you can use the followings
     $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
       sqlite-devel libev-devel zlib-devel
 
+If you are installing from the dev branch, you might need to install the following additional package: 
+
+    $ sudo yum install js-devel
 ## Build and install
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
