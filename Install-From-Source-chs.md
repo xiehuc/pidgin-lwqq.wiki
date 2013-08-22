@@ -5,19 +5,19 @@ Build On Linux
 
 安装下列软件包(注意你的发行版可能使用与此不同的包名)
 
-    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) zlib(开发包)
+    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) zlib(开发包) js(开发包)
 
 在 Ubuntu/Debian 上，可以用以下命令安装
     
     $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
-      libpurple-dev libsqlite3-dev
+      libpurple-dev libsqlite3-dev js-dev
 
 注意编译需要 libpurple>=2.8。推荐使用 curl>=7.22.0，否则图片收发可能有问题。
 
 在 Fedora 上，可以用以下命令安装
 
     $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
-      sqlite-devel zlib-devel
+      sqlite-devel zlib-devel js-devel
 
 
 ### 编译安装 ###
