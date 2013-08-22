@@ -3,7 +3,7 @@
 Install the following packages (Note that the package names may be different on your distribution)
 
     gcc g++ make cmake pkg-config glib(dev package) curl(dev package) libpurple(dev package) 
-    sqlite3(dev package) libev(dev package) zlib(dev package)
+    sqlite3(dev package) libev(dev package) zlib(dev package) js(dev package)
 
 On Ubuntu/Debian, you can use the followings
     
@@ -23,7 +23,7 @@ Please note that the compilation requires libpurple>=2.8. And it's recommended t
 On Fedora, you can use the followings
 
     $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
-      sqlite-devel libev-devel zlib-devel
+      sqlite-devel libev-devel zlib-devel js-devel
 
 If you are installing from the dev branch, you might need to install the following additional package: 
 
