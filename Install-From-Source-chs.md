@@ -10,7 +10,7 @@ Build On Linux
 在 Ubuntu/Debian 上，可以用以下命令安装
     
     $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
-      libpurple-dev libsqlite3-dev js-dev
+      libpurple-dev libsqlite3-dev libmozjs185-dev
 
 注意编译需要 libpurple>=2.8。推荐使用 curl>=7.22.0，否则图片收发可能有问题。
 
