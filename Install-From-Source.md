@@ -62,6 +62,9 @@ Build On Windows
     -    在win8下编译，会因为wstcpip和winsock的冲突，导致无法编译，需要调整include的顺序。
     -    在[这里](http://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/gcc-core-4.4.0-mingw32-dll.tar.gz/download)下载并解压缩到win32-dev中
 3. 在第2步中就会获取glib的依赖,所以这里不用再做什么.
+4. 在[这里](http://ftp.mozilla.org/pub/mozilla.org/js/js185-1.0.0.tar.gz)下载spider monkey的源代码，然后提取其中的js/src并解压到win32-dev/js-1.8.5中，然后下载[mozila-build](https://ftp.mozilla.org/pub/mozilla.org/mozilla/libraries/win32/MozillaBuildSetup-Latest.exe)并安装。
+5. 下载visual studio express 2010并安装，然后按照[Build_Documentation](https://developer.mozilla.org/en-US/docs/SpiderMonkey/Build_Documentation)来编译js-1.8.5
+    -    可能js-config.h会出现问题，需要在dist/inlcude/js-config.h加入` #define JS_BYTES_PER_WORD  4`宏定义
 
 ### build ###
 
