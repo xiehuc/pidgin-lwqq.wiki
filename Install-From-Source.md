@@ -58,8 +58,9 @@ Build On Windows
 2. 从[这里](http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.7/pidgin-2.10.7.tar.bz2/download)下载pidgin的源代码,并且解压缩到`lwqq_root/pidgin`目录下,根据[BuildWinPidgin](https://developer.pidgin.im/wiki/BuildingWinPidgin)编译Windows版本的Pidgin(其实主要是为了获取libpurple)
     编译完成之后把该文件夹复制到`lwqq_root/win32-dev/pidgin`目录下.
     -    bonjourd的编译依赖获取太麻烦了，所以我们这里直接修改`pidgin/libpurple/protocols/Makefile.mingw`.删除bonjour.
-    -    nss的那个包文件夹名字为nss-3.13.6-nspr-4.9.2
-    -    在win8下编译，会因为wstcpip和winsock的冲突，导致无法编译，无解。
+    -    一些包的名字有问题，应该是源代码不是最新的缘故：nss的那个包文件夹名字为nss-3.13.6-nspr-4.9.2以及pidgin-inst-deps-20120910
+    -    在win8下编译，会因为wstcpip和winsock的冲突，导致无法编译，需要调整include的顺序。
+    -    在[这里](http://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/gcc-core-4.4.0-mingw32-dll.tar.gz/download)下载并解压缩到win32-dev中
 3. 在第2步中就会获取glib的依赖,所以这里不用再做什么.
 
 ### build ###
