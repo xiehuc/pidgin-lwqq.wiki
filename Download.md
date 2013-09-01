@@ -1,6 +1,8 @@
 ### 0.2a ###
 
+* [mac osx](http://www.kuaipan.cn/file/id_25315138538047094.htm)---build on 2013-9-01
 * [windows](http://www.kuaipan.cn/file/id_25315138538046848.htm)---build on 2013-8-31
+
 
 ### 0.1e ###
 
