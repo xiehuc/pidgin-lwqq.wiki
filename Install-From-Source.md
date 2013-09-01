@@ -54,7 +54,7 @@ Build On Mac OSX
 -----------------
 
 1.  下载adium的源代码并且使用`xcodebuild -configuration Debug`来编译adium
-2.  使用brew安装sqlite3,zlib,curl的开发包
+2.  使用brew安装sqlite3,zlib,curl,spidermonkey的开发包`brew install sqlite3 zlib curl spidermonkey`
 3.  用xcode打开`pidgin-lwqq/adium/adium-lwqq.xcodeproj`然后编译。目录如下：  
     ├── adium  
     └── pidgin-lwqq
