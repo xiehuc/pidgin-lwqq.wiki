@@ -1,12 +1,7 @@
 ## Installation
 * [下载](wiki/Download)
 * [从源代码安装](wiki/Install-From-Source)
-* [在 Ubuntu/Debian 上安装](wiki/Installation-on-Ubuntu-and-Debian-chs)
-* [在 openSUSE 上安装](wiki/Installation-on-openSUSE-chs)
-* [Install from source](wiki/Install-from-source-eng)
-* [Installation on Ubuntu and Debian](wiki/Installation-on-Ubuntu-and-Debian)
-* [Installation on Arch Linux](wiki/Installation-on-Arch-Linux)
-* [Installation on openSUSE](wiki/Installation-on-openSUSE)
+* [在 Linux 上安装](wiki/Install-On-Linux)
 
 
 ## User Guide
