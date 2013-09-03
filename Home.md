@@ -2,6 +2,7 @@
 * [下载](wiki/Download)
 * [从源代码安装](wiki/Install-From-Source)
 * [在 Linux 上安装](wiki/Install-On-Linux)
+* [在 MacOSX 上安装](wiki/Install-On-MacOSX)
 
 
 ## User Guide
