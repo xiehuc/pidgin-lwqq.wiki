@@ -87,11 +87,11 @@ Build On Windows
     git submodule update
     cd pidgin-lwqq
     mkdir build;cd build
-    cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=`lwqq_root/win32-dev`的绝对路径 -DNLS=Off
+    cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=`lwqq_root/win32-dev`的绝对路径 -DINST_ZIP=On
     make
 
-绝对不要开NLS，在mingw编译下引用intl库会加载libgcc_s_dw2-1.dll 这会导致退出的时候的异常错误。
-最后,就可以在`build/src`目录下获得libwebqq.dll
+最后,就可以在`build/src`目录下获得libwebqq.dll.
+`INST_ZIP`选项可以自动打包成zip文件，使用`make package`之后可以在`build`目录下获得zip包
 
 ### install ###
 
