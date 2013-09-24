@@ -1,3 +1,7 @@
+### 0.2.c ###
+
+* [windows](http://www.kuaipan.cn/file/id_25315138538047487.htm)---build on 2013-9-24
+
 ### 0.2a ###
 
 * [windows](http://www.kuaipan.cn/file/id_25315138538046848.htm)---build on 2013-9-19
