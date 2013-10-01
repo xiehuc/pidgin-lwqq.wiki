@@ -1,7 +1,7 @@
 ### 0.2.c ###
 
+* [mac osx](http://www.kuaipan.cn/file/id_25315138538047488.htm)---build on 2013-10-01
 * [windows](http://www.kuaipan.cn/file/id_25315138538047487.htm)---build on 2013-9-24
-* [mac osx](http://www.kuaipan.cn/file/id_25315138538047488.htm)---build on 2013-9-25
 
 ### 0.2a ###
 
