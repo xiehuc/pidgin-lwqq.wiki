@@ -5,12 +5,16 @@ Build On Linux
 
 安装下列软件包(注意你的发行版可能使用与此不同的包名)
 
-    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) zlib(开发包) js(开发包)
+    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) zlib(开发包) 
+
+可选包（通常提供了更好的性能，推荐安装）
+
+    js(开发包) libev(开发包)
 
 在 Ubuntu/Debian 上，可以用以下命令安装
     
     $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
-      libpurple-dev libsqlite3-dev libmozjs185-dev
+      libpurple-dev libsqlite3-dev libmozjs185-dev libev-dev
 
 注意编译需要 libpurple>=2.8。推荐使用 curl>=7.22.0，否则图片收发可能有问题。
 
@@ -32,12 +36,18 @@ Build On Linux
     $ make
     $ sudo make install
 
-### 可选依赖 ###
+请确保自己真正理解了每步的含义，如果不能，请自行google。
+
+### 选项 ###
 
 编译成功以后会出现如下的提示：需要特别注意
 
+    ================lwqq flags=====================
+    -- With Libev (Option)     : Off
     ===============================================
-    -- With Libev (Option)     : YES
+
+    ===============pidgin-lwqq flags===============
+    -- With Mozjs (Option)     : Off
     -- Native Language Support : true
     -- Install Path            : /usr/lib/purple-2
     ===============================================
@@ -46,9 +56,11 @@ Build On Linux
                 因为一些系统如ubuntu的libcurl的dns查询是同步方式的,所以在网络环境差的时候容易
                 卡UI.libev能够有效的解决这种问题.但是鉴于平时测定单纯用libpurple的eventloop的效能也不算太差,所以libev使
                 用可选方式支持.
+-   With Mozjs: 提供javascript解析hash.js的能力，能够快速应对webqq更新js的情况而无需重新编译。（不过最近webqq更新js的频率变低了)
 -   Native Laguage Support: 编译多语言支持，会自动检测是否有gettext环境并自动启用，可以通过 -DNLS=Off来强制关闭
 -   Install Path:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
 
+可以使用`cmake .. -DWITH_{...}`来强制打开关闭特性
 
 Build On Mac OSX
 -----------------
