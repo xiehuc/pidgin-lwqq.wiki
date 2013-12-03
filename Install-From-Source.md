@@ -52,15 +52,29 @@ Build On Linux
     -- Install Path            : /usr/lib/purple-2
     ===============================================
 
--   With Libev: 可以减少UI的卡顿问题，会自动检测是否安装了libev-dev包来自动启用。
+-   *With Libev*: 可以减少UI的卡顿问题，会自动检测是否安装了libev-dev包来自动启用。
                 因为一些系统如ubuntu的libcurl的dns查询是同步方式的,所以在网络环境差的时候容易
                 卡UI.libev能够有效的解决这种问题.但是鉴于平时测定单纯用libpurple的eventloop的效能也不算太差,所以libev使
                 用可选方式支持.
--   With Mozjs: 提供javascript解析hash.js的能力，能够快速应对webqq更新js的情况而无需重新编译。（不过最近webqq更新js的频率变低了)
--   Native Laguage Support: 编译多语言支持，会自动检测是否有gettext环境并自动启用，可以通过 -DNLS=Off来强制关闭
--   Install Path:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
+-   *With Mozjs*: 提供javascript解析hash.js的能力，能够快速应对webqq更新js的情况而无需重新编译。（不过最近webqq更新js的频率变低了),支持mozjs185和mozjs17(对于gentoo)两种,默认以mozjs185优先
+-   *Native Laguage Support*: 编译多语言支持，会自动检测是否有gettext环境并自动启用，可以通过 -DNLS=Off来强制关闭
+-   *Install Path*:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
 
 可以使用`cmake .. -DWITH_{...}`来强制打开关闭特性
+
+### For CentOS Users ###
+
+我看到很多CentOS用户去自己编译安装libmozjs185,但是又搞不定的,我在这里强调,mozjs185包是**可选**的,也就是说不用它也能正常编译,正常使用.这个时候会直接使用`lwqq_util_hashQ`函数来做hash解析,如果使用了mozjs185则会自动从我的sae站点上下载hash.js提供解析.
+
+这里需要说明的是,为什么要使用mozjs185,是为了**不用重新编译就更新hash解析**,
+解析hash函数有两种方式,一种是将js翻译成c代码嵌入源代码中,另外一种是直接依赖js引擎mozjs,然后从webqq的js代码中趴下来hash相关的部分解析.
+因为在一段时间的时候腾讯发飙,经常更新hash函数,但是pidgin-lwqq依赖的是传统的二进制发行方式,无法应对网络的快速变化,所以我使用了mozjs包来实现不用重新编译就能够相对快速的应对hash的变化,前提是任何人(比如我)从webqq的js中抽取hash相关的代码,放在发布页(比如sae)上,这样所有pidgin-lwqq用户就可以自动下载然后进行hash了.
+
+但是现在hash已经稳定了,所以我再次将js转换成c代码放在了lwqq_util_hashQ函数中,如果没有mozjs的支持则会使用该函数.唯一的不同是如果下次hash又更新了,会提示"hash函数更新"无法登录.需要等待有人将js翻译成c然后提交,我再接受patch,然后再自己重新编译源代码或者交给其它发行版的维护者编译二进制包.经过这样一个很长的周期.
+
+而如果是使用了mozjs了,那么只要有人把js抽出来放在发布页上(可以是我自己的,也可以是第三方发布页,需要在数据库中指定),就可以重新登录了,其周期大大小于前者,基本上半天时间就可以完成.并且对于一般用户是几乎透明的.
+
+说了这么多,就是**CentOS用户完全没有必要去安装mozjs185包**
 
 Build On Mac OSX
 -----------------
