@@ -73,6 +73,12 @@ Build On Linux
 
 其实我还有很多想说的,但是我说了结果肯定会引起不愉快的,所以我还是先闭口吧.
 
+我随便找了一个centos可用的mozjs,可以用下面的方法安装
+
+    #yum localinstall http://packages.squiz.net/centos/5/x86_64/mozjs17-devel-17.0.0-4.el5.centos-squiz.x86_64.rpm http://packages.squiz.net/centos/5/x86_64/mozjs17-17.0.0-4.el5.centos-squiz.x86_64.rpm
+
+其它的步骤就和上面的一样了.
+
 另外,可能centos上需要**make两次**才能编译,这个可能是cmake2.6的问题,cmake2.6实在是太老了,我在其它系统上面也没有遇到问题,所以就没有去排查了.应该不是我配置写得不好的原因.
 
 Build On Mac OSX
