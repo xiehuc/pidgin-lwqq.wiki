@@ -80,8 +80,7 @@
 ### 增强的群聊天提醒 ###
 
 大部分人会使用libnotify插件做提醒。嘛这个插件是几年前的了，而且版本号更低。
-其实有一个libnotify+插件。这个插件功能要强一些，就连群聊天也能够提醒。见wiki：Recommand Plugin。
-不过我感觉挺丑陋的。这个插件依赖作者另外写的一个event handle的插件。作为底层。
+其实有tony2001修改的插件。这个插件功能要强一些，就连群聊天也能够提醒。见[wiki：Recommand Plugin](Recommend-Plugin#recommand)。
 要是觉得不够理想的话，自己fork源代码改去。再发上来让大家方便方便。反正我是不改的，也不该我改。
 要习惯游戏规则。pidgin插件非常的丰富。善用之。
 
