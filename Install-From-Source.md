@@ -104,6 +104,7 @@ Build On Windows
     -    在[这里](http://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/gcc-core-4.4.0-mingw32-dll.tar.gz/download)下载并解压缩到win32-dev中
 3. 在第2步中就会获取glib的依赖,所以这里不用再做什么.
 4. 在[这里](https://osspack32.googlecode.com/files/SpiderMonkey-1.8.5_mingw32.7z)下载spider monkey的mingw32预编译好的包，解压缩到win32-dev/js-1.8.5-mingw32目录下.
+5. 要求 mingw 的 gcc **在 4.6.2 及以下**
 
 ### prepare directly ###
 
