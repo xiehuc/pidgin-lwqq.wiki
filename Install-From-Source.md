@@ -104,7 +104,7 @@ Build On Windows
     -    在[这里](http://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/gcc-core-4.4.0-mingw32-dll.tar.gz/download)下载并解压缩到win32-dev中
 3. 在第2步中就会获取glib的依赖,所以这里不用再做什么.
 4. 在[这里](https://osspack32.googlecode.com/files/SpiderMonkey-1.8.5_mingw32.7z)下载spider monkey的mingw32预编译好的包，解压缩到win32-dev/js-1.8.5-mingw32目录下.
-5. 要求 mingw 的 gcc **在 4.6.2 及以下**
+5. 需要使用在上面提供的依赖的压缩包文件，如果是随意复制其它来源的dll(如pthreadGC2.dll会导致这些dll依赖libgccsw***.dll 从而使得静态链接的libwebqq.dll失效，直接导致了pidgin退出的时候出现异常错误)
 
 ### prepare directly ###
 
@@ -119,13 +119,12 @@ Build On Windows
     git submodule update
     cd pidgin-lwqq
     mkdir build;cd build
-    cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=`lwqq_root/win32-dev`的绝对路径 -DINST_ZIP=On
+    cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=`lwqq_root/win32-dev`的绝对路径 -DPACKAGE=ZIP
     make
 
 最后,就可以在`build/src`目录下获得libwebqq.dll.
-`INST_ZIP`选项可以自动打包成zip文件，使用`make package`之后可以在`build`目录下获得zip包
+`PACKAGE`选项可以自动打包成zip文件，使用`make package`之后可以在`build`目录下获得zip包
 
 ### install ###
 
-将libwebqq.dll复制到pidgin程序目录下plugins文件夹,将libcurl.dll,sqlite3.dll,zlib1.dll复制到pidgin程序目录下,
-执行pidgin就可以在协议中看到WebQQ协议了.
+将制作的zip包解压缩到pidgin的根目录即可。执行pidgin就可以在协议中看到WebQQ协议了。
