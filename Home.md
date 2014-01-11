@@ -20,5 +20,4 @@
 * [ubuntu 12.10 在线帐户](wiki/gnome3.6-ubuntu-online-account)
 
 ## TODO
-* [TODO list](wiki/todo)
 * [Road Map](wiki/Road-Map)
