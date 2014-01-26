@@ -207,6 +207,9 @@ pidgin的群的聊天记录有一个bug.直接在好友列表上右键查看是�
 因为webqq经常更改hash验证，使得依靠编译的pidgin-lwqq不得不经常升级。为了以后的方便，
 从某一个版本开始就集成了本地js引擎，直接通过解析js来完成hash函数的计算。
 
+**note** 需要编译的时候开启[libmozjs](Install-From-Source#wiki-%E9%80%89%E9%A1%B9)的支持，
+检查是否编译的时候开启了mozjs，可以在pidgin的`关于pidgin-lwqq`对话框中查看
+
 首先会读取~/.config/lwqq/hash.js文件来计算。如果不存在该文件或者该文件的计算出来的
 hash导致了服务器返回的50号错误，则会从http://pidginlwqq.sinaapp.com/hash.js下载hash.js
 这个网站是我设置的，并且只有我自己有更新权限，所以上面的内容可以认为是安全的。
