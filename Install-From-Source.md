@@ -25,6 +25,7 @@ Build On Linux
 
 
 ### 编译安装 ###
+安装master分支
 
     $ git clone https://github.com/xiehuc/pidgin-lwqq.git
     $ cd pidgin-lwqq
@@ -36,7 +37,16 @@ Build On Linux
     $ make
     $ sudo make install
 
+安装dev分支
+
+    ...
+    $ cd pidgin-lwqq
+    $ git checkout dev
+    $ git submodule init
+    ...
+
 请确保自己真正理解了每步的含义，如果不能，请自行google。
+
 
 ### 选项 ###
 
