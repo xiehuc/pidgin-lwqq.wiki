@@ -1,9 +1,13 @@
+#### Q:登录时出现用户名密码错误，但是我输入的是正确的密码 ####
+A: 您的密码是否超过16位，如果是，请尝试更换一个小于16位的密码，现在修改密码限制为6-16位，所以我没有办法测试大于16位的密码（可能是你以前修改的）
+
 #### Q:出现Hash Function Wrong, WebQQ Protocol update怎么办 ####
 A:这是关于[hash过程](https://github.com/xiehuc/pidgin-lwqq/wiki/simple-user-guide#hash%E8%BF%87%E7%A8%8B)的内容。
 简单说来就是
-1.   等一段时间
-2.   google搜索第三方hash.js发布页
-3.   更新数据库链接。
+
+1.  等一段时间
+2.  google搜索第三方hash.js发布页
+3.  更新数据库链接。
 
 #### Q:登录一段时间后无法获取群员列表 ####
 A:这是关于[Relink](https://github.com/xiehuc/pidgin-lwqq/wiki/simple-user-guide#%E5%8F%91%E9%80%81relink%E9%97%B4%E9%9A%94m)的内容
