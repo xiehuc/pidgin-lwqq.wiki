@@ -1,6 +1,6 @@
-### dev branch ###
+### 0.2.d ###
 
-* [windows](http://www.kuaipan.cn/file/id_25315138538048270.htm)---build on 2014-01-11
+* [windows](http://www.kuaipan.cn/file/id_25315138538048270.htm)---build on 2014-02-16
 * [mac osx](http://www.kuaipan.cn/file/id_25315138538048272.htm)---build on 2014-01-11
 
 ### 0.2.c ###
