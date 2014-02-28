@@ -76,7 +76,7 @@
 目前没有群通知的正式支持,不过有很多其它的解决方案:
 
 1.  有 dispensable提供的[群聊天脚本](http://dispensable.github.io/2013/12/09/).
-2.  在推荐插件中提供的libnotify+有群聊天提醒的功能,不过不能和普通的好友聊天区分开来.
+2.  在推荐插件中提供的[libnotify+](https://github.com/xiehuc/pidgin-lwqq/wiki/Recommend-Plugin#wiki-recommand)有群聊天提醒的功能,不过不能和普通的好友聊天区分开来.
 
 ### 群成员名片 ###
 
