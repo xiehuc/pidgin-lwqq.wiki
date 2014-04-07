@@ -3,9 +3,12 @@ Build On Linux
 
 ### 编译依赖 ###
 
+从0.3.0版本开始,pidgin-lwqq和lwqq库已经完全分离,但是lwqq的API依然经常改动.
+首先需要从 [lwqq](https://github.com/xiehuc/lwqq) 按照wiki编译安装
+
 安装下列软件包(注意你的发行版可能使用与此不同的包名)
 
-    gcc g++ make cmake pkg-config glib(开发包) curl(开发包) libpurple(开发包) sqlite3(开发包) zlib(开发包) 
+    gcc g++ make cmake pkg-config glib(开发包) libpurple(开发包) lwqq(源代码编译)
 
 可选包（通常提供了更好的性能，推荐安装）
 
@@ -13,36 +16,30 @@ Build On Linux
 
 在 Ubuntu/Debian 上，可以用以下命令安装
     
-    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev libcurl4-openssl-dev\
-      libpurple-dev libsqlite3-dev libmozjs185-dev libev-dev
+    $ sudo apt-get install build-essential cmake pkg-config libglib2.0-dev \
+      libpurple-dev 
 
 注意编译需要 libpurple>=2.8。推荐使用 curl>=7.22.0，否则图片收发可能有问题。
 
 在 Fedora 上，可以用以下命令安装
 
-    $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libcurl-devel libpurple-devel\
-      sqlite-devel zlib-devel js-devel
+    $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libpurple-devel
 
 
 ### 编译安装 ###
-安装master分支
+安装master分支,可以用git clone,或者是下载源码zip包
 
-    $ git clone https://github.com/xiehuc/pidgin-lwqq.git
-    $ cd pidgin-lwqq
-    $ git submodule init
-    $ git submodule update
     $ mkdir build
     $ cd build
     $ cmake ..
     $ make
     $ sudo make install
 
-安装dev分支
+安装dev分支,可以从 [dev](https://github.com/xiehuc/pidgin-lwqq/tree/dev) 下载, 或者使用下面的命令
 
     ...
-    $ cd pidgin-lwqq
-    $ git checkout dev
-    $ git submodule init
+    $ git clone https://github.com/xiehuc/pidgin-lwqq.git
+    $ git checkout -b dev origin/dev
     ...
 
 请确保自己真正理解了每步的含义，如果不能，请自行google。
@@ -50,23 +47,14 @@ Build On Linux
 
 ### 选项 ###
 
+由于把大部分功能都移到了lwqq中了,所以需要仔细阅读下lwqq的编译选项
 编译成功以后会出现如下的提示：需要特别注意
 
-    ================lwqq flags=====================
-    -- With Libev (Option)     : Off
-    ===============================================
-
     ===============pidgin-lwqq flags===============
-    -- With Mozjs (Option)     : Off
     -- Native Language Support : true
     -- Install Path            : /usr/lib/purple-2
     ===============================================
 
--   *With Libev*: 可以减少UI的卡顿问题，会自动检测是否安装了libev-dev包来自动启用。
-                因为一些系统如ubuntu的libcurl的dns查询是同步方式的,所以在网络环境差的时候容易
-                卡UI.libev能够有效的解决这种问题.但是鉴于平时测定单纯用libpurple的eventloop的效能也不算太差,所以libev使
-                用可选方式支持.
--   *With Mozjs*: 提供javascript解析hash.js的能力，能够快速应对webqq更新js的情况而无需重新编译。（不过最近webqq更新js的频率变低了),支持mozjs185和mozjs17(对于gentoo)两种,默认以mozjs185优先
 -   *Native Laguage Support*: 编译多语言支持，会自动检测是否有gettext环境并自动启用，可以通过 -DNLS=Off来强制关闭
 -   *Install Path*:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
 
