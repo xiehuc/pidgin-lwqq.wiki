@@ -4,7 +4,7 @@ Build On Linux
 ### 编译依赖 ###
 
 从0.3.0版本开始,pidgin-lwqq和lwqq库已经完全分离,但是lwqq的API依然经常改动.
-首先需要从 [lwqq](https://github.com/xiehuc/lwqq) 按照wiki编译安装
+首先需要从 [lwqq](https://github.com/xiehuc/lwqq/wiki/Build-From-Source) 按照wiki编译安装
 
 安装下列软件包(注意你的发行版可能使用与此不同的包名)
 
@@ -59,25 +59,6 @@ Build On Linux
 -   *Install Path*:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
 
 可以使用`cmake .. -DWITH_{...}`来强制打开关闭特性
-
-### For CentOS Users ###
-
-由于Centos上面的很多包都太老了,导致没有mozjs185,这里需要说明的是,这里需要说明的是,我只能尽量去向后兼容,对于做到对centos现有的兼容程度已经付出了很多的劳动,而且始终没有办法避免包太老的问题,我已经决定不再**回复centos编译问题提出的任何issue**,请自行解决,现在还有很多人没有明白mozjs185是怎么回事:
-
-1. mozjs185包是**可选**的
-2. 开启了mozjs185包的好处是以后在webqq更换了hash校验之后能很快重新登录,并且是对用户透明的.因为这里需要别人先发issue说hash函数更新了,我去从官网的js中把hash相关的趴下来,放到sae中,然后其它用户在下次登录的时候会自动从sae下载hash.js从而顺利验证.
-3. 不开启mozjs185不影响平时的使用,但是在webqq更换了hash校验之后就会提示错误,并且只有等到我把js翻译成c语言,然后放到github上,再由自己重新编译源代码或者是等待别人打包好的二进制包.所以周期比较长
-4. 把js翻译成c的工作我以后会越来越少做,因为我相当于是义务性质的工作,想翻译或者是不想翻译是我的事,因为我已经提供了更好的解决方案,至于自己因为包太老的原因我只能表示我已经尽力的,翻译js的工作是重复的,多余的.如果是你觉得我十分的懒惰,或者是性格恶劣或者是不够意思,我想说"这里是开放的平台",请不要把压力都集中在某一个人上面,因为**完全可以提交patch**,这个项目开了这么久了**也见多少人pull request**,这个开源的气氛完全没有.
-
-其实我还有很多想说的,但是我说了结果肯定会引起不愉快的,所以我还是先闭口吧.
-
-我随便找了一个centos可用的mozjs,可以用下面的方法安装
-
-    #yum localinstall http://packages.squiz.net/centos/5/x86_64/mozjs17-devel-17.0.0-4.el5.centos-squiz.x86_64.rpm http://packages.squiz.net/centos/5/x86_64/mozjs17-17.0.0-4.el5.centos-squiz.x86_64.rpm
-
-其它的步骤就和上面的一样了.
-
-另外,可能centos上需要**make两次**才能编译,这个可能是cmake2.6的问题,cmake2.6实在是太老了,我在其它系统上面也没有遇到问题,所以就没有去排查了.应该不是我配置写得不好的原因.
 
 Build On Mac OSX
 -----------------
