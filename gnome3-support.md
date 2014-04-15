@@ -24,6 +24,7 @@
 
 也可以直接在下面下载。
 
+*  [for gnome 3.12](https://github.com/xiehuc/gnome-shell-extensions-pidgin)
 *  [for gnome 3.10](https://github.com/GutenYe/gnome-shell-extensions-pidgin/tree/bugfix)
 *  [for gnome 3.8](https://github.com/Psykar/gnome-shell-extensions-pidgin)
 *  [for gnome 3.6](https://github.com/thedeadparrot/gnome-shell-extensions-pidgin)
