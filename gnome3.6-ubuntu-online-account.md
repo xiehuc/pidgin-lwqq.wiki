@@ -1,4 +1,4 @@
-（废弃)
+(废弃)
 ========
 
 pidgin-lwqq不再支持empathy了。
