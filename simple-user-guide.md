@@ -83,6 +83,7 @@
 
 1.  有 dispensable提供的[群聊天脚本](http://dispensable.github.io/2013/12/09/).
 2.  在推荐插件中提供的[libnotify+](https://github.com/xiehuc/pidgin-lwqq/wiki/Recommend-Plugin#wiki-recommand)有群聊天提醒的功能,不过不能和普通的好友聊天区分开来.
+3.  我为gnome3.12 版本以上的 [gnome-shell-extension-pidgin](https://github.com/xiehuc/gnome-shell-extensions-pidgin) 添加了一些patch, 从而重新支持了群聊天提醒. 
 
 ### 群成员名片 ###
 
