@@ -30,13 +30,11 @@
 *  [for gnome 3.6](https://github.com/thedeadparrot/gnome-shell-extensions-pidgin)
 *  [for gnome 3.4](https://github.com/kagesenshi/gnome-shell-extensions-pidgin)
 
-安装过程就不用说了。
-
-该插件是使用dbus通信的，所以要在pidgin的插件中开启`dbus示例`这个插件才行。
+安装过程就不用说了，该插件的实现原理是使用dbus通信的。
 
 ### 其他设置 ###
 
-因为已经使用gnome3的继承聊天了，会和以前的通知机制冲突，
+因为已经使用gnome3的集成聊天了，会和以前的通知机制冲突，
 下面的设置都是在pidgin->工具->插件 中完成的
 
 1. 去把libnotify插件给完全禁用了。
