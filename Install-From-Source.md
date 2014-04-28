@@ -76,8 +76,10 @@ Build On Windows
 ### prepare ###
 
 1. 参考[lwqq/wiki](https://github.com/xiehuc/lwqq/wiki/Build-From-Source#build-on-windows)配置好编译环境
+2. 下载[lwqq](https://github.com/xiehuc/lwqq)并放在`lwqq_root/lwqq`目录下并编译
+    -    新建的文件夹必须为build，查找路径是写死了的
+    -    使用 `cmake .. -G "MSYS Makefiles" -DWIN32_LIBS_DIR=... -DWITH_LIBUV=Off -DWITH_LIBEV=Off` 编译.因为异步直接使用pidgin内置的支持来完成
 2. 从[这里](http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.9/pidgin-2.10.9.tar.bz2/download)下载pidgin的源代码,并且解压缩到`lwqq_root/pidgin`目录下,根据[BuildWinPidgin](https://developer.pidgin.im/wiki/BuildingWinPidgin)编译Windows版本的Pidgin(其实主要是为了获取libpurple)
-    -    bonjourd的编译依赖获取太麻烦了，所以我们这里直接修改`pidgin/libpurple/protocols/Makefile.mingw`.删除bonjour.
     -    一些包的名字有问题，应该是源代码不是最新的缘故：nss的那个包文件夹名字为nss-3.13.6-nspr-4.9.2以及pidgin-inst-deps-20120910
     -    在win8下编译，会因为wstcpip和winsock的冲突，导致无法编译，需要调整include的顺序:将 `#include "internal.h"` 放在 `#include <windows.h>` 前面,在以下文件中
          +    pidgin/win32/gtkdocklet-win32.c  
