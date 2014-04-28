@@ -84,6 +84,13 @@ Build On Windows
          +    pidgin/win32/gtkwin32dep.c
          +    pidgin/win32/wspell.c 在 `#include <windows.h>` 前面添加 `#include "internal.h"`
          +    pidgin/plugins/win32/winprefs/winprefs.c 将 `#include "internal.h"` 放在 `#include <gtk/gdkwin32.h>` 前面
+         +    为了方便可以直接将下面的文本复制为patch.sh,放在pidgin目录下并用 ``sh patch.sh`` 来自动替换:
+
+                  sed -i '0,/^#include.*/s//#include "internal.h"\n&/' \
+	               pidgin/win32/gtkdocklet-win32.c \
+	               pidgin/win32/gtkwin32dep.c \
+	               pidgin/win32/wspell.c \
+	               pidgin/plugins/win32/winprefs/winprefs.c
     -    在[这里](http://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/gcc-core-4.4.0-mingw32-dll.tar.gz/download)下载并解压缩到win32-dev中
     -    使用 `make -f Makefile.mingw install` 编译
 3. 在第2步中就会获取glib的依赖,所以这里不用再做什么.
