@@ -58,9 +58,8 @@ VERBOSE的输出等级分为下面5类:
 backtrace信息必须要求使用编译时带-g参数编译的，所以有两种方式：
 
 1. 使用Ubuntu的PPA的
-只需要安装带有debug信息的包即可
 
-    sudo apt-get install pidgin-lwqq-dbg
+pidgin-lwqq和lwqq两个包已经包含调试符号，无需另行安装或编译。
 
 2. 手工编译方式
 因为一般从源中安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
