@@ -6,13 +6,9 @@ Ubuntu via PPA
     $ sudo add-apt-repository ppa:lainme/pidgin-lwqq
     $ sudo apt-get update
 
-安装稳定版本（对应于 master 分支）
+安装
 
     $ sudo apt-get install pidgin-lwqq
-
-安装测试版本（对应于 preview/dev 分支）
-
-    $ sudo apt-get install pidgin-lwqq-unstable
 
 PPA也可以用于 Debian，但不保证一定能工作。
 
