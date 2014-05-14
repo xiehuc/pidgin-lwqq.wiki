@@ -59,7 +59,7 @@ backtrace信息必须要求使用编译时带-g参数编译的，所以有两种
 
 1. 使用Ubuntu的PPA的
   
-  安装 pidgin-lwqq-dbg 包即可，这也会同时安装 lwqq-dbg 包。
+  安装 pidgin-lwqq-dbg 包即可，这也会同时安装 liblwqq-dbg 包。
 
     sudo apt-get install pidgin-lwqq-dbg
 
