@@ -59,9 +59,9 @@ backtrace信息必须要求使用编译时带-g参数编译的，所以有两种
 
 1. 使用Ubuntu的PPA的
   
-  安装 pidgin-lwqq-dbg 包即可，这也会同时安装 liblwqq-dbg 包。
+  pidgin-lwqq 和 lwqq 的调试信息分别在 pidgin-lwqq-dbg 和 liblwqq-dbg 两个包中，可以一起安装方便调试。
 
-    sudo apt-get install pidgin-lwqq-dbg
+    sudo apt-get install pidgin-lwqq-dbg liblwqq-dbg 
 
 2. 手工编译方式
 因为一般从源中安装的版本都不含有调试信息.所以首先我们需要下载源代码编译.
@@ -81,7 +81,7 @@ backtrace信息必须要求使用编译时带-g参数编译的，所以有两种
 
 主要是为了获取backtrace，事实上，可以通过生成core dump，并且直接发给我文件来完成。但是coredump有些很大，200MB左右，并不适合网络传输.所以最后还是直接贴出来的方式比较好.
 
-**backtrace和具体的程序的版本相关,需要提交时附带git的commit号**
+**backtrace和具体的程序的版本相关,需要提交时附带git的commit号** (通过PPA安装的，包版本中gitxxx.yyy中yyy部分即是commit号)
 
 然后请运行源代码包里面的debug.sh,它设定了一些gdb的flags.
 主要是不要拦截开启了SSL之后的SIGPIPE信号.
