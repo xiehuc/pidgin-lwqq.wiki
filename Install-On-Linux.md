@@ -10,7 +10,7 @@ Ubuntu via PPA
 
     $ sudo apt-get install pidgin-lwqq
 
-PPA也可以用于 Debian，但不保证一定能工作。
+PPA 也可以用于 Debian，但不保证一定能工作。另外，pidgin-lwqq-unstable 已经不再支持和更新。
 
 Arch Linux via 
 ---------------------
