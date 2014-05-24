@@ -62,14 +62,8 @@ Build On Linux
 
 ### 常见问题 ###
 
-1.  编译时提示找不到lwqq:
-    
-    ``package 'lwqq>=0.3.0' not found`` , 请先安装lwqq再重新编译。如果已经安装了，
-    检查一下pkg-config是否能够找到lwqq: ``pkg-config --list-all | grep lwqq``, 找不到请网上阅读一下
-    ``man pkg-config`` 了解其原理，确保安装的lwqq.pc文件是在 ``PKG_CONFIG_PATH`` 中
-2.  打开pidgin找不到webqq协议: 
-    
-    仔细阅读 [lwqq wiki](https://github.com/xiehuc/lwqq/wiki/Build-From-Source#build-1) 中build一小节的note部分的内容.
+1.  [编译时提示找不到lwqq](../FAQ#package-lwqq-not-found)
+2.  [打开pidgin找不到webqq协议](../FAQ#cant-see-webqq-protocol)
 
 Build On Mac OSX
 -----------------
