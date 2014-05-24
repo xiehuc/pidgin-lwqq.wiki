@@ -1,7 +1,7 @@
 Build On Linux
 --------------
 
-### 编译依赖 ###
+### 安装依赖 ###
 
 从0.3.0版本开始,pidgin-lwqq和lwqq库已经完全分离,但是lwqq的API依然经常改动.
 首先需要从 [lwqq](https://github.com/xiehuc/lwqq/wiki/Build-From-Source) 按照wiki编译安装
@@ -59,6 +59,17 @@ Build On Linux
 -   *Install Path*:  自动检测purple-2的安装目录。无需再使用*CMAKE_INSTALL_PREFIX*宏
 
 可以使用`cmake .. -DWITH_{...}`来强制打开关闭特性
+
+### 常见问题 ###
+
+1.  编译时提示找不到lwqq:
+    
+    ``package 'lwqq>=0.3.0' not found`` , 请先安装lwqq再重新编译。如果已经安装了，
+    检查一下pkg-config是否能够找到lwqq: ``pkg-config --list-all | grep lwqq``, 找不到请网上阅读一下
+    ``man pkg-config`` 了解其原理，确保安装的lwqq.pc文件是在 ``PKG_CONFIG_PATH`` 中
+2.  打开pidgin找不到webqq协议: 
+    
+    仔细阅读 [lwqq wiki](https://github.com/xiehuc/lwqq/wiki/Build-From-Source#build-1) 中build一小节的note部分的内容.
 
 Build On Mac OSX
 -----------------
