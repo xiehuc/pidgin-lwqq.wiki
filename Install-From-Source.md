@@ -62,8 +62,8 @@ Build On Linux
 
 ### 常见问题 ###
 
-1.  [编译时提示找不到lwqq](../FAQ#package-lwqq-not-found)
-2.  [打开pidgin找不到webqq协议](../FAQ#cant-see-webqq-protocol)
+1.  [编译时提示找不到lwqq](https://github.com/xiehuc/pidgin-lwqq/wiki/FAQ#package-lwqq-not-found)
+2.  [打开pidgin找不到webqq协议](https://github.com/xiehuc/pidgin-lwqq/wiki/FAQ#cant-see-webqq-protocol)
 
 Build On Mac OSX
 -----------------
