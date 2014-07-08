@@ -1,7 +1,7 @@
 ### 0.3.1 ###
 
-* [windows](http://www.kuaipan.cn/file/id_25315138538048920.htm?source=1) --- build on 2014-06-14
-* [mac osx](http://www.kuaipan.cn/file/id_25315138538048919.htm?source=1) --- build on 2014-06-14
+* [windows](http://www.kuaipan.cn/file/id_25315138538048920.htm) --- build on 2014-06-14
+* [mac osx](http://www.kuaipan.cn/file/id_25315138538048919.htm) --- build on 2014-06-14
 
 ### 0.3.0 ###
 
