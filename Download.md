@@ -1,3 +1,6 @@
+### above 0.4.0 ###
+* [百度云](http://pan.baidu.com/s/1c0mxjaw)
+
 ### 0.3.1 ###
 
 * [windows](http://www.kuaipan.cn/file/id_25315138538048920.htm) --- build on 2014-06-14
