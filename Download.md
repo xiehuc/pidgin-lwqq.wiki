@@ -1,5 +1,9 @@
 ### above 0.4.0 ###
 * [百度云](http://pan.baidu.com/s/1c0mxjaw)
+* [launchpad for debain series](https://launchpad.net/~lainme/+archive/ubuntu/pidgin-lwqq/+packages)
+* [copr for fedora series](http://copr-be.cloud.fedoraproject.org/results/mosquito/myrepo)
+* [opensuse series](http://software.opensuse.org/package/pidgin-lwqq?search_term=pidgin-lwqq)
+* it would never provide windows and macosx binary anymore
 
 ### 0.3.1 ###
 
