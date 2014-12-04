@@ -30,6 +30,9 @@
 *  [for gnome 3.6](https://github.com/thedeadparrot/gnome-shell-extensions-pidgin)
 *  [for gnome 3.4](https://github.com/kagesenshi/gnome-shell-extensions-pidgin)
 
+对于 gnome 3.14 及以上的, 可以直接在 extension.gnome.org 网站搜索 `pidgin-im-integration` 这是一个
+长期有效的插件, 替代了原来的 gnome-shell-extensions-pidgin. 功能更强大.
+
 安装过程就不用说了，该插件的实现原理是使用dbus通信的。
 
 ### 其他设置 ###
