@@ -14,10 +14,7 @@
 ## FAQ
 * [FAQ](wiki/FAQ)
 * [已知问题](wiki/Known-Issue)
-* [从旧版本升级](wiki/Update-from-Old-Version)
-* [测试计划免责申明](wiki/preview-project)
 * [如何调试](wiki/How-To-Debug)
-* [ubuntu 12.10 在线帐户](wiki/gnome3.6-ubuntu-online-account)
 
 ## TODO
 * [Road Map](wiki/Road-Map)
