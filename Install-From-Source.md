@@ -25,6 +25,15 @@ Build On Linux
 
     $ sudo yum install gcc gcc-c++ make cmake pkgconfig glib-devel libpurple-devel
 
+#### Gentoo Users ####
+
+  请添加 gentoo-zh overlay  
+
+    $ layman -a gentoo-zh
+
+然后直接全自动编译:
+
+    $ emerge pidgin-lwqq 
 
 ### 编译安装 ###
 安装master分支,可以用git clone,或者是下载源码zip包
