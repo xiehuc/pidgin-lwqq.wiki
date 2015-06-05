@@ -280,8 +280,8 @@ WebQQ 已经阉割掉这个功能很多年了.
 
 pidgin-lwqq 将所有的好友申请都储存到系统日志中的, 可以在pidgin主界面的 ``工具``- ``系统日志`` 中查看。
 
-其他
-----
+高级
+------
 
 hash function
 ~~~~~~~~~~~~~~
@@ -340,3 +340,50 @@ encryption.js
 encryption.js, 在每次登录的时候交由它来算密码加密.
 
 因此这时 mozjs 又成了一个必选依赖了.
+
+upload server
+~~~~~~~~~~~~~~
+
+webqq不能发送图片和文件已经不是一天两天的事情了， 为了解决这个长期的问题， 在
+0.6.0版本加入了一个全新的内容扩展的功能，从而很好的解决了该问题。
+
+内容扩展(Message Content Extension)是一个普通的文本消息，只有pidgin-lwqq自己能
+够解析，而不能解析的就原样显示。其格式如下::
+
+  :field:`param`[`param` ...]
+
+现在定义的参数最多为5个。熟悉rst格式的应该比较熟悉，比如最常用的图片和文件的扩展::
+
+  :img:`url`
+  :file:`url``name``size`
+
+现在就可以将这个消息发送给对方，如果对方是pidgin-lwqq，就能自动下载url去显示图
+片等等。如果对方是pc qq，那看到了url之后用户也会本能的点开它。从而看到图片。
+
+于是，结合上传服务器，整个过程如下:
+
+|  1. pidgin上传图片/文件到自定义服务器
+|  2. 服务器返回url地址
+|  3. lwqq格式化好内容扩展发送给对方
+|  4. pidgin收到内容扩展，然后解析
+|  5. 下载图片并显示
+
+上传服务器地址可以自由选择，为了一个安全性的考虑，还可以使用源码包里面的server
+目录，自己搭建一个服务器[#]_ 。分为图片服务器，默认值是 `img.vim-cn.com`_ ，
+另外一个可选的SAE服务器是 http://pidginlwqq.sinaapp.com/images.php
+(我搭的)。向服务器发送POST消息，其格式是:
+
+.. code:: bash
+
+  curl -F 'name=@file' -F 'user=qqnumber' url
+
+多了一个user是为了对于自定义服务器进行一些区分。
+
+文件服务器是 http://pidginlwqq.sinaapp.com/images.php ，因为 p.vim-cn.com 无法
+发送二进制文件。其发送格式是同图片服务器一样的。
+
+.. [#] 若搭建服务器，可以考虑使用Sina App Engine或者虚拟主机，现在虚拟主机十分
+   便宜的说，一般一年便宜的有40元钱的。免费的也行，不过安全性感觉不怎么好。另外
+   虚拟主机可以用来搭建goagent的服务翻墙，很爽的说。
+.. _img.vim-cn.com: http://img.vim-cn.com
+.. _p.vim-cn.com: http://p.vim-cn.com
