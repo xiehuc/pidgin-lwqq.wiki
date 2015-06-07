@@ -387,3 +387,15 @@ webqq不能发送图片和文件已经不是一天两天的事情了， 为了�
    虚拟主机可以用来搭建goagent的服务翻墙，很爽的说。
 .. _img.vim-cn.com: http://img.vim-cn.com
 .. _p.vim-cn.com: http://p.vim-cn.com
+
+make SAE server
+~~~~~~~~~~~~~~~~
+
+1. 首先再SAE中申请账户, 创建一个应用
+2. 然后将源码目录中的server/sae上传上去
+3. 然后在服务管理中创建一个Storage, 取名叫lwqqbed, 设置如图
+
+   .. image:: images/storage_setting.png
+
+4. 可以用curl测试一下搭建是否成功.
+5. 最后在pidgin中,将图片服务器和文件服务器都设置成新地址,就可以了.
