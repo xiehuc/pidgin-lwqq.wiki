@@ -117,7 +117,7 @@ Build On Windows
 
 ### prepare directly ###
 
-也可以直接下载整理好的[pidgin-dependencies](http://www.kuaipan.cn/file/id_25315138538047089.htm)和[pidgin-lwqq-dependencies](http://www.kuaipan.cn/file/id_25315138538047090.htm)直接解压缩到win32-dev中，pidgin源代码中需要修改的文件放在了pidgin-dependencies/pidgin目录下了。
+也可以直接下载整理好的[傻瓜包](http://pan.baidu.com/s/1c0mxjaw#path=%252Fpidgin-lwqq%252F%25E7%25BC%2596%25E8%25AF%2591%25E5%2582%25BB%25E7%2593%259C%25E5%258C%2585)中的pidgin-dependencies.7z和pidgin-lwqq-dependencies.7z直接解压缩到win32-dev中，pidgin源代码中需要修改的文件放在了pidgin-dependencies/pidgin目录下了。
 
 ### build ###
 
